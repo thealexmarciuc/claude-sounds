@@ -23,7 +23,7 @@ Then start a new session. That's it.
 In Claude Code, type:
 
 ```
-/approval-sound:set-sound C:path	oyour-sound.mp3
+/approval-sound:set-sound ~/Music/my-sound.mp3
 ```
 
 mp3, wav, m4a and aiff all work. It plays the new sound once so you can hear it, and it keeps your choice across plugin updates. To go back to the built-in sound:
