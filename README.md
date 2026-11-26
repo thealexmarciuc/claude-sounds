@@ -7,7 +7,7 @@ A sound for Claude Code when Claude needs your approval or asks you a question. 
 In Claude Code (terminal or the desktop app), type these two commands:
 
 ```
-/plugin marketplace add al3xmrc/claude-sounds
+/plugin marketplace add thealexmarciuc/claude-sounds
 /plugin install approval-sound@claude-sounds
 ```
 
