@@ -1,0 +1,12 @@
+{
+  "name": "claude-sounds",
+  "owner": { "name": "al3xmrc" },
+  "description": "Sounds for Claude Code.",
+  "plugins": [
+    {
+      "name": "approval-sound",
+      "source": "./plugins/approval-sound",
+      "description": "Plays a sound when Claude needs your approval or asks you a question."
+    }
+  ]
+}

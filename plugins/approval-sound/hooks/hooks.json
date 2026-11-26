@@ -1,0 +1,20 @@
+{
+  "hooks": {
+    "Notification": [
+      {
+        "matcher": "permission_prompt|elicitation_dialog|agent_needs_input",
+        "hooks": [
+          { "type": "command", "async": true, "command": "bash \"${CLAUDE_PLUGIN_ROOT}/scripts/play.sh\"" }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "mcp__ccd_turn__wrap_up",
+        "hooks": [
+          { "type": "command", "async": true, "command": "bash \"${CLAUDE_PLUGIN_ROOT}/scripts/play.sh\" --only-if-ask" }
+        ]
+      }
+    ]
+  }
+}

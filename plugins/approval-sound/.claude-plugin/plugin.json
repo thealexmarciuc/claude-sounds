@@ -1,0 +1,6 @@
+{
+  "name": "approval-sound",
+  "version": "1.0.0",
+  "author": { "name": "al3xmrc" },
+  "description": "Plays a sound when Claude needs your approval or asks you a question."
+}
